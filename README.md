@@ -9,8 +9,8 @@
 
 <p align="center"><!-- BADGES:START -->
   <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg"></a>
-  <a href="https://sakhadib.github.io/Awesome-Bangla-NLP-Papers/"><img alt="1571 papers" src="https://img.shields.io/badge/papers-1571-3D33E0?style=flat-square"></a>
-  <a href="https://github.com/sakhadib/Awesome-Bangla-NLP-Papers/actions/workflows/update.yml"><img alt="Updated 2026-12" src="https://img.shields.io/badge/updated-2026--12-E0306E?style=flat-square"></a>
+  <a href="https://sakhadib.github.io/Awesome-Bangla-NLP-Papers/"><img alt="1585 papers" src="https://img.shields.io/badge/papers-1585-3D33E0?style=flat-square"></a>
+  <a href="https://github.com/sakhadib/Awesome-Bangla-NLP-Papers/actions/workflows/update.yml"><img alt="Updated 2027-01" src="https://img.shields.io/badge/updated-2027--01-E0306E?style=flat-square"></a>
   <a href="https://sakhadib.github.io/Awesome-Bangla-NLP-Papers/"><img alt="Search the website" src="https://img.shields.io/badge/search-website-11142B?style=flat-square"></a>
   <a href="https://github.com/sakhadib/Awesome-Bangla-NLP-Papers/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/sakhadib/Awesome-Bangla-NLP-Papers?style=flat-square&color=3D33E0"></a>
 <!-- BADGES:END --></p>
@@ -60,7 +60,7 @@ Looking for prior work in Bangla NLP means searching the ACL Anthology, then Ope
 
 ## At a glance
 
-**1571 papers** from 1994 to 2027: 570 from the ACL Anthology and 1001 from other venues and arXiv, found through OpenReview. Last refreshed 2026-12. The [website](https://sakhadib.github.io/Awesome-Bangla-NLP-Papers/) searches all of them, including abstracts.
+**1585 papers** from 1994 to 2027: 572 from the ACL Anthology and 1013 from other venues and arXiv, found through OpenReview. Last refreshed 2027-01. The [website](https://sakhadib.github.io/Awesome-Bangla-NLP-Papers/) searches all of them, including abstracts.
 
 <table>
 <tr>
@@ -70,7 +70,7 @@ Looking for prior work in Bangla NLP means searching the ACL Anthology, then Ope
 | :-- | --: |
 | Main language | 1010 |
 | One of a few languages | 441 |
-| One of many languages | 120 |
+| One of many languages | 119 |
 
 </td>
 <td valign="top">
@@ -81,7 +81,7 @@ Looking for prior work in Bangla NLP means searching the ACL Anthology, then Ope
 | Hate speech, abuse and misinformation | 177 |
 | Core linguistics | 160 |
 | Sentiment and emotion | 149 |
-| Machine translation | 131 |
+| Machine translation | 130 |
 
 </td>
 <td valign="top">
@@ -89,13 +89,31 @@ Looking for prior work in Bangla NLP means searching the ACL Anthology, then Ope
 | Contribution | Papers |
 | :-- | --: |
 | Dataset | 516 |
-| Shared task | 188 |
+| Shared task | 187 |
 | Tool | 118 |
 | Survey | 20 |
 
 </td>
 </tr>
 </table>
+
+## New this month (15)
+
+- [Front Matter](https://aclanthology.org/2025.banglalp-1.0/). Firoj Alam et al., *Proceedings of the Second Workshop on Bangla Language Processing (BLP-2025)*, 2025
+- [Front Matter](https://aclanthology.org/2023.banglalp-1.0/). Firoj Alam et al., *Proceedings of the First Workshop on Bangla Language Processing (BLP-2023)*, 2023
+- [Improved Speech Emotion Recognition in Bengali Language using Deep Learning](https://openreview.net/forum?id=f8OAwoozIa). Syem Aziz et al., *2023 26th International Conference on Computer and Information Technology (ICCIT)*, 2023
+- [Model Adaptation for ASR in low-resource Indian Languages](https://doi.org/10.48550/arXiv.2307.07948). Abhayjeet Singh et al., *arXiv*, 2023
+- [Bangla-BERT: Transformer-Based Efficient Model for Transfer Learning and Language Understanding](https://doi.org/10.1109/ACCESS.2022.3197662). M. Kowsher et al., *IEEE Access*, 2022
+- [Inclusive bidirectional conversion system between Chittagonian and standard Bangla](https://doi.org/10.11591/eei.v11i1.3237). Nahid Hossain et al., *Bulletin of Electrical Engineering and Informatics*, 2022
+- [Bangla Handwritten Word Recognition System Using Convolutional Neural Network](https://doi.org/10.1109/IMCOM51814.2021.9377410). Md. Tanvir Hossain, Md. Wahid Hasan, Amit Kumar Das, *IMCOM 2021*, 2021
+- [Bangla hate speech detection on social media using attention-based recurrent neural network](https://doi.org/10.1515/jisys-2020-0060). Amit Kumar Das et al., *J. Intell. Syst. 2021*, 2021
+- [Depressed People Detection from Bangla Social Media Status using LSTM and CNN Approach](https://publons.com/wos-op/publon/51749743/). Tabassum Ferdous Mumu, Ishrat Jahan Munni, Amit Kumar Das, *Journal of Engineering Advancements*, 2021
+- [GTCOM Neural Machine Translation Systems for WMT21](https://aclanthology.org/2021.wmt-1.3/). Chao Bei et al., *Proceedings of the Sixth Conference on Machine Translation*, 2021
+- [Implementation Of Recurrent Neural Network With Language Model For Automatic Articulation Identification System In Bangla](https://publons.com/wos-op/publon/48190233/). Masiath Mubassira, Amit Kumar Das, *International Journal of Advanced Networking and Applications*, 2021
+- [Performance Analysis On Bangla Handwritten Digit Recognition Using CNN And Transfer Learning](https://publons.com/wos-op/publon/49207053/). Afsana Hossain et al., *International Journal of Advanced Networking and Applications*, 2021
+- [Sentiment Analysis on Bengali Facebook Comments To Predict Fan's Emotions Towards a Celebrity](https://publons.com/wos-op/publon/51749712/). *Journal of Engineering Advancements*, 2021
+- [A Speech Recognition System for Bengali Language using Recurrent Neural Network](https://doi.org/10.1109/CCOMS.2019.8821629). Jahirul Islam et al., *ICCCS 2019*, 2019
+- [An Automated System of Sentiment Analysis from Bangla Text using Supervised Learning Techniques](https://doi.org/10.1109/CCOMS.2019.8821658). Rashedul Amin Tuhin et al., *ICCCS 2019*, 2019
 
 ## Papers by task
 
@@ -958,7 +976,7 @@ Each task opens to its papers, newest first. Tags mark what a paper contributes.
 </details>
 
 <details>
-<summary><b>Machine translation</b> (131)</summary>
+<summary><b>Machine translation</b> (130)</summary>
 
 - [A computer graphics-based model to generate dynamic 3D animations for corresponding Bangla sign language gestures using HamNoSys to SiGML conversion](https://doi.org/10.1007/s10462-025-11370-z). Ahsanul Karim et al., *Artif. Intell. Rev. 2026*, 2026 `Dataset` `Method` `Tool`
 - [BanglaSTEM: A Parallel Corpus and Term-Weighted Evaluation for Technical Bangla-English Translation](https://aclanthology.org/2026.acl-srw.34/). Kazi Reyazul Hasan, A. B. M. Alim Al Islam, Muhammad Abdullah Adnan, *Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop)*, 2026 `Dataset` `Method` `Evaluation`
@@ -1044,7 +1062,6 @@ Each task opens to its papers, newest first. Tags mark what a paper contributes.
 - [EduMT: Developing Machine Translation System for Educational Content in Indian Languages](https://aclanthology.org/2021.icon-main.6/). Ramakrishna Appicharla, Asif Ekbal, Pushpak Bhattacharyya, *Proceedings of the 18th International Conference on Natural Language Processing (ICON)*, 2021 `Dataset`
 - [English to Bengali Neural Machine Translation Using Global Attention Mechanism](https://publons.com/wos-op/publon/52205000/). Sheikh Abujar et al., *Lecture Notes in Networks and Systems*, 2021
 - [Ensembling of Distilled Models from Multi-task Teachers for Constrained Resource Language Pairs](https://aclanthology.org/2021.wmt-1.8/). Amr Hendy et al., *Proceedings of the Sixth Conference on Machine Translation*, 2021 `Method` `Shared task`
-- [GTCOM Neural Machine Translation Systems for WMT21](https://aclanthology.org/2021.wmt-1.3/). Chao Bei, Hao Zong, *Proceedings of the Sixth Conference on Machine Translation*, 2021 `Shared task`
 - [Investigating the roles of sentiment in machine translation](https://doi.org/10.1007/s10590-021-09291-z). Sainik Kumar Mahata, Dipankar Das, Sivaji Bandyopadhyay, *Mach. Transl. 2021*, 2021 `Method` `Evaluation`
 - [Multimodal Neural Machine Translation System for English to Bengali](https://aclanthology.org/2021.mmtlrl-1.6/). Shantipriya Parida et al., *Proceedings of the First Workshop on Multimodal Machine Translation for Low Resource Languages (MMTLRL 2021)*, 2021 `Method`
 - [Neural machine translation of low-resource languages using SMT phrase pair injection](https://doi.org/10.1017/S1351324920000303). Sukanta Sen et al., *Nat. Lang. Eng. 2021*, 2021 `Method`
@@ -1130,9 +1147,9 @@ Each task opens to its papers, newest first. Tags mark what a paper contributes.
 - [Smart reception: An artificial intelligence driven bangla language based receptionist system employing speech, speaker, and face recognition for automating reception services](https://doi.org/10.1016/j.engappai.2024.108923). Khondaker A. Mamun et al., *Engineering Applications of Artificial Intelligence*, 2024 `Method` `Tool`
 - [Textless NLP - Zero Resource Challenge with Low Resource Compute](https://doi.org/10.48550/arXiv.2409.19015). Krithiga Ramadass et al., *arXiv*, 2024 `Method`
 - [Unveiling personality traits through Bangla speech using Morlet wavelet transformation and BiG](https://doi.org/10.1016/j.nlp.2024.100113). Md. Sajeebul Islam Sk., Md. Golam Rabiul Alam, *Nat. Lang. Process. J. 2024*, 2024 `Dataset` `Method`
+- [An improved extrinsic monolingual plagiarism detection approach of the Bengali text](https://doi.org/10.11591/ijece.v13i4.pp4256-4267). Syem Aziz et al., *International Journal of Electrical and Computer Engineering (IJECE)*, 2023 `Method`
 - [Bangla-Wave: Improving Bangla Automatic Speech Recognition Utilizing N-gram Language Models](https://doi.org/10.1145/3587828.3587872). Mohammed Rakib et al., *ICSCA 2023*, 2023 `Evaluation`
 - [BeAts: Bengali Speech Acts Recognition using Multimodal Attention Fusion](https://doi.org/10.21437/Interspeech.2023-1146). Ahana Deb et al., *INTERSPEECH 2023*, 2023 `Dataset` `Method`
-- [Improved Speech Emotion Recognition in Bengali Language using Deep Learning](https://openreview.net/forum?id=f8OAwoozIa). Syem Aziz et al., *2023 26th International Conference on Computer and Information Technology (ICCIT)*, 2023 `Method`
 - [Improving Automatic Speech Recognition with Dialect-Specific Language Models](https://doi.org/10.1007/978-3-031-48309-7_5). Raj Gothi, Preeti Rao, *SPECOM (1) 2023*, 2023 `Method` `Shared task`
 - [OOD-Speech: A Large Bengali Speech Recognition Dataset for Out-of-Distribution Benchmarking](https://doi.org/10.48550/arXiv.2305.09688). Fazle Rabbi Rakib et al., *arXiv*, 2023 `Dataset`
 - [Pseudo-Labeling for Domain-Agnostic Bangla Automatic Speech Recognition](https://aclanthology.org/2023.banglalp-1.16/). Rabindra Nath Nandi et al., *Proceedings of the First Workshop on Bangla Language Processing (BLP-2023)*, 2023 `Dataset` `Method` `Evaluation`
@@ -1624,7 +1641,7 @@ Each task opens to its papers, newest first. Tags mark what a paper contributes.
 - [Mixed-Distil-BERT: Code-mixed Language Modeling for Bangla, English, and Hindi](https://doi.org/10.48550/arXiv.2309.10272). Nishat Raihan, Dhiman Goswami, Antara Mahmud, *arXiv*, 2023 `Method`
 - [On Evaluation of Bangla Word Analogies](https://aclanthology.org/2023.emnlp-main.811/). Mousumi Akter, Souvika Sarkar, Shubhra Kanti Karmaker Santu, *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing*, 2023 `Dataset` `Evaluation`
 - [VACASPATI: A Diverse Corpus of Bangla Literature](https://aclanthology.org/2023.ijcnlp-main.72/). Pramit Bhattacharyya et al., *Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)*, 2023 `Dataset`
-- [Bangla-BERT: Transformer-Based Efficient Model for Transfer Learning and Language Understanding](https://doi.org/10.1109/ACCESS.2022.3197662). M. Kowsher et al., *IEEE Access*, 2022 `Dataset` `Method` `Evaluation`
+- [Bangla Handwritten Character and Digit Recognition Using Deep Convolutional Neural Network on Augmented Dataset and Its Applications](https://doi.org/10.1109/IMCOM53663.2022.9721634). M. Kowsher et al., *IMCOM 2022*, 2022 `Dataset` `Method` `Evaluation`
 - [BanglaBERT: Language Model Pretraining and Benchmarks for Low-Resource Language Understanding Evaluation in Bangla](https://aclanthology.org/2022.findings-naacl.98/). Abhik Bhattacharjee et al., *Findings of the Association for Computational Linguistics: NAACL 2022*, 2022 `Dataset` `Method` `Evaluation`
 - [CNN for Modeling Sanskrit Originated Bengali and Hindi Language](https://aclanthology.org/2022.aacl-main.4/). Chowdhury Rahman et al., *Proceedings of the 2nd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 12th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)*, 2022 `Method` `Evaluation`
 - [Comparative Analysis of Cross-lingual Contextualized Word Embeddings](https://aclanthology.org/2022.mrl-1.6/). Hossain Shaikh Saadi et al., *Proceedings of the 2nd Workshop on Multi-lingual Representation Learning (MRL)*, 2022 `Method` `Evaluation`
@@ -1692,7 +1709,7 @@ Each task opens to its papers, newest first. Tags mark what a paper contributes.
 </details>
 
 <details>
-<summary><b>Other</b> (53)</summary>
+<summary><b>Other</b> (68)</summary>
 
 - [BdSL-SPOTER: A Transformer-Based Framework for Bengali Sign Language Recognition with Cultural Adaptation](https://doi.org/10.1007/978-3-032-14495-9_23). Sayad Ibna Azad, Md. Atiqur Rahman, 2026 `Method`
 - [Bengali Sign Language Recognition Through Hand Pose Estimation Using Multi-branch Spatial-Temporal Attention Model](https://doi.org/10.1007/s42979-026-04990-x). Abu Saleh Musa Miah et al., *SN Computer Science*, 2026 `Dataset` `Method` `Evaluation`
@@ -1709,6 +1726,7 @@ Each task opens to its papers, newest first. Tags mark what a paper contributes.
 - [BdSLW60: A word-level bangla sign language dataset](https://doi.org/10.1007/s11042-025-20792-4). Husne Ara Rubaiyeat et al., *Multim. Tools Appl. 2025*, 2025 `Dataset` `Method` `Evaluation`
 - [BengaliDiff: Diffusion Model for Few-Shot Bengali Font Generation](https://doi.org/10.1007/978-3-032-09371-4_7). Md Bilayet Hossain et al., *ICDAR (Workshops 2) 2025*, 2025 `Dataset` `Method`
 - [Fine-Tuning Video Transformers for Word-Level Bangla Sign Language: A Comparative Analysis for Classification Tasks](https://doi.org/10.48550/arXiv.2506.04367). Jubayer Ahmed Bhuiyan Shawon, Hasan Mahmud, Kamrul Hasan, *arXiv*, 2025 `Evaluation`
+- [Front Matter](https://aclanthology.org/2025.banglalp-1.0/). Firoj Alam et al., *Proceedings of the Second Workshop on Bangla Language Processing (BLP-2025)*, 2025
 - [Initial Design of a Serious Game for Reducing Risks of Prenatal Excessive Gestational Weight Gain in Bangla](https://doi.org/10.1007/978-3-031-93061-4_15). Tabriji Islam et al., *HCI (58) 2025*, 2025 `Tool`
 - [Real-Time Bangla Sign Language Detection and Recognition Using YOLOv10](https://doi.org/10.1007/978-981-96-0185-1_33). Shakil Ahmed et al., 2025
 - [Usability and User Experience Evaluation of a Travel Planning App Developed in Bangla Utilizing User-Centered Design Principle](https://doi.org/10.1007/978-981-97-9532-1_24). Tasnuba Badrul et al., 2025 `Tool`
@@ -1724,15 +1742,29 @@ Each task opens to its papers, newest first. Tags mark what a paper contributes.
 - [Bengali Movie Recommendation System using K Nearest Neighbor and Cosine Similarity](https://doi.org/10.1145/3605423.3605432). Sanzida Akter et al., *ICCTA 2023*, 2023 `Tool`
 - [Deep Learning-based Bangla Sign Language Detection with an Edge Device](https://doi.org/10.1016/j.iswa.2023.200224). Sumaya Siddique et al., *Intell. Syst. Appl. 2023*, 2023 `Evaluation` `Tool`
 - [Dy-poThon: A Bangla Sentence-Learning System for Children with Dyslexia](https://aclanthology.org/2023.icon-1.42/). Dipshikha Podder et al., *Proceedings of the 20th International Conference on Natural Language Processing (ICON)*, 2023 `Tool`
+- [Front Matter](https://aclanthology.org/2023.banglalp-1.0/). Firoj Alam et al., *Proceedings of the First Workshop on Bangla Language Processing (BLP-2023)*, 2023
+- [Improved Speech Emotion Recognition in Bengali Language using Deep Learning](https://openreview.net/forum?id=f8OAwoozIa). Syem Aziz et al., *2023 26th International Conference on Computer and Information Technology (ICCIT)*, 2023
+- [Model Adaptation for ASR in low-resource Indian Languages](https://doi.org/10.48550/arXiv.2307.07948). Abhayjeet Singh et al., *arXiv*, 2023
 - [Bangla Natural Language Processing: A Comprehensive Analysis of Classical, Machine Learning, and Deep Learning-Based Methods](https://doi.org/10.1109/ACCESS.2022.3165563). Ovishake Sen et al., *IEEE Access 2022*, 2022 `Survey`
+- [Bangla-BERT: Transformer-Based Efficient Model for Transfer Learning and Language Understanding](https://doi.org/10.1109/ACCESS.2022.3197662). M. Kowsher et al., *IEEE Access*, 2022
 - [DeshiFoodBD: Development of a Bangladeshi Traditional Food Image Dataset and Recognition Model Using Inception V3](https://doi.org/10.1007/978-981-19-2347-0_50). Samrat Kumar Dey et al., 2022 `Dataset` `Method`
+- [Inclusive bidirectional conversion system between Chittagonian and standard Bangla](https://doi.org/10.11591/eei.v11i1.3237). Nahid Hossain et al., *Bulletin of Electrical Engineering and Informatics*, 2022
 - [Revisiting Anwesha:Enhancing Personalised and Natural Search in Bangla](https://aclanthology.org/2022.icon-main.24/). Arup Das et al., *Proceedings of the 19th International Conference on Natural Language Processing (ICON)*, 2022 `Dataset` `Method` `Evaluation`
 - [Teaching Sentence in Hindi and Bangla with An Assistive System to The Children with Dyslexia](https://doi.org/10.1109/ICALT55010.2022.00092). Dipshikha Podder, Manjira Sinha, Anupam Basu, *ICALT 2022*, 2022 `Method` `Tool`
 - [A Review of Bangla Natural Language Processing Tasks and the Utility of Transformer Models](https://arxiv.org/abs/2107.03844). Firoj Alam et al., *arXiv*, 2021 `Evaluation` `Survey`
+- [Bangla Handwritten Word Recognition System Using Convolutional Neural Network](https://doi.org/10.1109/IMCOM51814.2021.9377410). Md. Tanvir Hossain, Md. Wahid Hasan, Amit Kumar Das, *IMCOM 2021*, 2021
+- [Bangla hate speech detection on social media using attention-based recurrent neural network](https://doi.org/10.1515/jisys-2020-0060). Amit Kumar Das et al., *J. Intell. Syst. 2021*, 2021
 - [Cross-Lingual Training with Dense Retrieval for Document Retrieval](https://arxiv.org/abs/2109.01628). Peng Shi et al., *arXiv*, 2021 `Evaluation`
+- [Depressed People Detection from Bangla Social Media Status using LSTM and CNN Approach](https://publons.com/wos-op/publon/51749743/). Tabassum Ferdous Mumu, Ishrat Jahan Munni, Amit Kumar Das, *Journal of Engineering Advancements*, 2021
 - [Design and Development of a Humanoid Robot for Sign Language Interpretation](https://doi.org/10.1007/s42979-021-00627-3). Ragib Amin Nihal et al., *SN Comput. Sci. 2021*, 2021 `Dataset` `Tool`
+- [GTCOM Neural Machine Translation Systems for WMT21](https://aclanthology.org/2021.wmt-1.3/). Chao Bei et al., *Proceedings of the Sixth Conference on Machine Translation*, 2021
+- [Implementation Of Recurrent Neural Network With Language Model For Automatic Articulation Identification System In Bangla](https://publons.com/wos-op/publon/48190233/). Masiath Mubassira, Amit Kumar Das, *International Journal of Advanced Networking and Applications*, 2021
+- [Performance Analysis On Bangla Handwritten Digit Recognition Using CNN And Transfer Learning](https://publons.com/wos-op/publon/49207053/). Afsana Hossain et al., *International Journal of Advanced Networking and Applications*, 2021
+- [Sentiment Analysis on Bengali Facebook Comments To Predict Fan's Emotions Towards a Celebrity](https://publons.com/wos-op/publon/51749712/). *Journal of Engineering Advancements*, 2021
 - [1000 Disease Ontology terms and their Wikidata mappings to 17 mostly Indian languages and English](https://openreview.net/forum?id=JaLP0J2rLl). Daniel Mietchen, *Zenodo*, 2020 `Dataset`
 - [A multiscript gaze-based assistive virtual keyboard](https://doi.org/10.1109/EMBC.2019.8856446). Hubert Cecotti et al., *EMBC 2019*, 2019 `Method` `Tool`
+- [A Speech Recognition System for Bengali Language using Recurrent Neural Network](https://doi.org/10.1109/CCOMS.2019.8821629). Jahirul Islam et al., *ICCCS 2019*, 2019
+- [An Automated System of Sentiment Analysis from Bangla Text using Supervised Learning Techniques](https://doi.org/10.1109/CCOMS.2019.8821658). Rashedul Amin Tuhin et al., *ICCCS 2019*, 2019
 - [Cross-Lingual Relevance Transfer for Document Retrieval](http://arxiv.org/abs/1911.02989). Peng Shi, Jimmy Lin, *arXiv*, 2019 `Evaluation`
 - [Developing a Technique for Overcoming the Searching Limitations of Documents](https://doi.org/10.1007/978-981-13-7564-4_59). Md. Muntasir Shahriar, Mohammad Shamsul Arefin, M. Ali Akber Dewan, *IJCCI 2018*, 2018 `Method` `Tool`
 - [Query Expansion in Resource-Scarce Languages: A Multilingual Framework Utilizing Document Structure](https://doi.org/10.1145/2997643). Arjun Atreya V et al., *ACM Trans. Asian Low Resour. Lang. Inf. Process. 2016*, 2016 `Method`
